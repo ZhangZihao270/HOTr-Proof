@@ -108,17 +108,9 @@ branch-dependent feedback are delayed. Ordinary background exchanges and
 acknowledgments are allowed. Eventual asynchronous storage alone is not proved
 to imply this selective visibility.
 
-The proof quantifies over deterministic handlers in the formalized
-three-replica register interface. It does not establish that every SMR protocol
-can be represented in this interface, or mechanically verify the extension to
-arbitrary replica counts. The exact assumptions appear in the `requires`
-clause of `original_hot_from_async_replication` and its referenced predicates.
+The precise assumptions are stated in `original_hot_from_async_replication`
+and its referenced predicates.
 
-## Provenance and license
+## License
 
-The Rust proof files and verification command are extracted unchanged from
-[`hybrid-consistency/formal/verus`](https://github.com/ZhangZihao270/hybrid-consistency/tree/0abe9be9752f9404630c3a37ceb18556be8f0219/formal/verus)
-at commit `0abe9be9752f9404630c3a37ceb18556be8f0219`.
-This repository separates the proof from the protocol implementations and
-experimental artifacts. The source repository's MIT license is retained in
-[`LICENSE`](LICENSE).
+See [`LICENSE`](LICENSE) for the MIT license.
